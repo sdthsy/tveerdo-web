@@ -1,0 +1,265 @@
+/* Премиальный стиль для бренда TVEERDO */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Georgia', serif; /* Более классический, дорогой шрифт */
+  line-height: 1.6;
+  color: #e0e0e0;
+  background: #121212; /* Глубокий черный/графитовый */
+  padding-bottom: 2rem;
+}
+
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+              url('https://images.unsplash.com/photo-1523293182086-76575c79767c?auto=format&fit=crop&w=1200&q=80');
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  text-align: center;
+  padding: 4rem 1rem;
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-bottom: 3px solid #c5a059;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  letter-spacing: 8px;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  color: #c5a059; /* Золотистый акцент */
+}
+
+.subtitle {
+  font-size: 1.4rem;
+  font-style: italic;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+  font-weight: 300;
+}
+
+.description {
+  font-size: 1.1rem;
+  margin-bottom: 3rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  opacity: 0.8;
+}
+
+.cta-button {
+  display: inline-block;
+  background: #c5a059;
+  color: #121212;
+  padding: 1.2rem 2.5rem;
+  border-radius: 2px; /* Строгие формы */
+  text-decoration: none;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 1rem;
+  transition: all 0.3s;
+  box-shadow: 0 4px 15px rgba(197, 160, 89, 0.3);
+}
+
+.cta-button:hover {
+  background: #b38f4d;
+  transform: translateY(-2px);
+}
+
+.philosophy {
+  padding: 4rem 1rem;
+  text-align: center;
+  background: #1a1a1a;
+}
+
+.philosophy h2 {
+  font-size: 2rem;
+  margin-bottom: 3rem;
+  color: #c5a059;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.feature {
+  padding: 2rem;
+  border: 1px solid #333;
+  transition: border-color 0.3s;
+}
+
+.feature:hover {
+  border-color: #c5a059;
+}
+
+.feature .icon {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.feature h3 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+.feature p {
+  font-size: 0.95rem;
+  color: #aaa;
+}
+
+.products {
+  padding: 4rem 1rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.products h2 {
+  text-align: center;
+  margin-bottom: 3rem;
+  font-size: 2rem;
+  color: #c5a059;
+  text-transform: uppercase;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2.5rem;
+}
+
+.product-card {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 0;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  border-color: #c5a059;
+}
+
+.product-card img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  filter: grayscale(20%);
+  transition: filter 0.3s;
+}
+
+.product-card:hover img {
+  filter: grayscale(0%);
+}
+
+.card-info {
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.card-info h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+  color: #fff;
+}
+
+.price {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #c5a059;
+  margin-bottom: 1.5rem;
+}
+
+.buy-button {
+  display: block;
+  background: transparent;
+  color: #c5a059;
+  border: 1px solid #c5a059;
+  text-align: center;
+  padding: 0.8rem;
+  text-decoration: none;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  transition: all 0.3s;
+}
+
+.buy-button:hover {
+  background: #c5a059;
+  color: #121212;
+}
+
+footer {
+  text-align: center;
+  padding: 4rem 1rem;
+  background: #0a0a0a;
+  border-top: 1px solid #333;
+  color: #666;
+}
+
+footer p {
+  font-size: 1rem;
+  color: #aaa;
+}
+
+.location {
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+  color: #888;
+}
+
+.social-links {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.social-links a {
+  color: #c5a059;
+  text-decoration: none;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  transition: opacity 0.3s;
+}
+
+.social-links a:hover {
+  opacity: 0.7;
+}
+
+.disclaimer {
+  margin-top: 2rem;
+  font-size: 0.75rem;
+  color: #444;
+  font-style: italic;
+}
+
+/* Mobile optimizations */
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+  
+  .hero .subtitle {
+    font-size: 1.1rem;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+}
